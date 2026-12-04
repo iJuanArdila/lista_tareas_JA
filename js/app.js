@@ -20,3 +20,25 @@ function actualizarResumen(){
     textoProgreso.textContent = porcentaje +' % completado';
     mensajeVacio.classList.toggle('oculto',total>0);
 }
+
+function crearTarea(texto){
+    const item=document.createElement('li');
+    item.classList.add('tarea');
+    
+    const textoTarea=document.createElement('span');
+    textoTarea.textContent=texto;
+
+    const botonCompletar=document.createElement('button');
+    botonCompletar.textContent='Completar';
+    botonCompletar.classList.add('boton-eliminar');
+
+    const botonEliminar=document.createElement('button');
+    botonEliminar.textContent='Eliminar';
+    botonEliminar.classList.add('boton-eliminar');
+
+    const botones=document.createElement('div');
+    botones.append(botonCompletar,botonEliminar);
+
+    item.append(textoTarea,botones);
+    return item;
+}

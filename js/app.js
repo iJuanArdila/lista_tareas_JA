@@ -15,9 +15,9 @@ function actualizarResumen(){
     if(total>0){
         porcentaje=Math.round((completadas/total)*100);
     }
-    contadores.textContent = 'total: '+total+ ' | Completadas: '+completadas+' | Pendientes'+pendientes;
+    contadores.textContent = 'Total: '+total+ ' | Completadas: '+completadas+' | Pendientes: '+pendientes;
     barraProgreso.style.width=porcentaje + '%';
-    textoProgreso.textContent = porcentaje +' % completado';
+    textoProgreso.textContent = porcentaje +' % Completado';
     mensajeVacio.classList.toggle('oculto',total>0);
 }
 
@@ -47,7 +47,7 @@ function agregarTarea(){
     const texto=campoTarea.value.trim();
 
     if(texto===''){
-        mensajeError.textContent='Escrone una tarea antes de agregar';
+        mensajeError.textContent='Escribe una tarea antes de agregar'; //correcion, decia escrone
         return;
     }
     mensajeError.textContent='';

@@ -1,0 +1,60 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  background-color: #6d0590;
+  margin: 0;
+  padding: 0;
+}
+
+.contenedor{
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.barra{
+    height: 12px;
+    background-color: #e9ecef;
+    border-radius: 6px;
+    overflow: hidden;    
+}
+
+.barra-progreso{
+    height: 100%;
+    width: 0;
+    background-color: #1971c2;
+}
+
+.formulario{
+    display: flex;
+    gap: 10px;
+}
+.formulario input{
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+}
+button{
+    padding: 8px 12 px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+}
+#boton-agregar,
+.boton-completar{
+    background-color: rgb(82, 7, 99);
+}
+.boton-eliminar{
+    background-color: rgb(118, 6, 6);
+}
+button:disabled{
+    background-color:cadetblue ;
+    color:#868e96;
+    cursor: not-allowed;
+}
